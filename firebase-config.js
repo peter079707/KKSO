@@ -6,7 +6,7 @@
 //  Panduan lengkap ada di PANDUAN-SETUP.md
 // ============================================================
 window.KKSO_CONFIG = {
-  adminEmail: "ISI_EMAIL_ADMIN_ANDA@gmail.com",
+  adminEmail: "silvester.julianusdw@gmail.com",
   firebase: {
     apiKey: "",
     authDomain: "",
