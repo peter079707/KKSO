@@ -95,13 +95,13 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "url": "apple-touch-icon.png",
     "revision": "fe2fe965c125e7a5b371d7e81956b88a"
   }, {
-    "url": "assets/workbox-window.prod.es5-Bd17z0YL.js",
+    "url": "workbox-window.prod.es5-Bd17z0YL.js",
     "revision": null
   }, {
-    "url": "assets/index-BX0E4unH.js",
+    "url": "index-BX0E4unH.js",
     "revision": null
   }, {
-    "url": "assets/index-B89TTqUn.css",
+    "url": "index-B89TTqUn.css",
     "revision": null
   }, {
     "url": "apple-touch-icon.png",
