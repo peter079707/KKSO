@@ -104,9 +104,6 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "url": "assets/index-B89TTqUn.css",
     "revision": null
   }, {
-    "url": "assets/aistudio/kkso-opname_07116828.html",
-    "revision": null
-  }, {
     "url": "apple-touch-icon.png",
     "revision": "fe2fe965c125e7a5b371d7e81956b88a"
   }, {
