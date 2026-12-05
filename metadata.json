@@ -1,0 +1,6 @@
+{
+  "name": "KKSO Opname Stok",
+  "description": "Aplikasi opname stok gudang offline-first (PWA) dengan kalkulator qty, analisis master data, dashboard, dan backup harian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
